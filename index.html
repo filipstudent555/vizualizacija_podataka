@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Istraživač globalnih kriza</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <h1>Istraživač globalnih kriza</h1>
+    </div>
+    <div class="hero-card">
+      <span id="active-crisis-label">Odaberi krizu</span>
+      <strong id="active-year-label">1990</strong>
+      <small>trenutna godina na karti</small>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="controls panel">
+      <div class="control-group">
+        <label for="indicator-select">Indikator</label>
+        <select id="indicator-select">
+          <option value="gdp_growth">Rast BDP-a (%)</option>
+          <option value="inflation">Inflacija (%)</option>
+          <option value="unemployment">Nezaposlenost (%)</option>
+        </select>
+      </div>
+
+      <div class="control-group wide">
+        <label>Države za linijski graf</label>
+        <div id="country-checkboxes" class="checkbox-grid"></div>
+      </div>
+
+      <div class="control-group crisis-buttons-group">
+        <label>Odaberi krizni period na grafu</label>
+        <div id="crisis-buttons" class="crisis-buttons"></div>
+      </div>
+
+      <div class="control-group slider-group">
+        <label for="year-slider">Godina: <span id="year-value">1990</span></label>
+        <input id="year-slider" type="range" min="1990" max="2024" value="1990" step="1" />
+      </div>
+
+      <div class="control-group buttons">
+        <button id="play-button">▶ Pokreni animaciju</button>
+        <button id="reset-button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <div class="charts-row">
+      <section class="card line-card">
+        <h2>Usporedba država kroz vrijeme</h2>
+        <svg id="line-chart"></svg>
+      </section>
+
+      <section class="card selected-bar-card">
+        <h2>Odabrane države u odabranoj godini</h2>
+        <svg id="selected-bar-chart"></svg>
+      </section>
+    </div>
+
+    <section class="grid-two">
+      <article class="panel chart-panel large">
+        <div class="panel-title">
+          <div>
+            <h2>Karta svijeta</h2>
+          </div>
+        </div>
+        <svg id="world-map"></svg>
+        <div id="map-country-info" class="map-country-info"></div>
+      </article>
+
+      <article class="panel analysis-panel">
+        <h2>Analitički sažetak</h2>
+        <div id="summary-cards" class="summary-cards"></div>
+        <hr />
+        <div id="crisis-description-block">
+          <h3>Opis krize u odabranoj godini</h3>
+          <p id="crisis-description"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="app.js"></script>
+</body>
+</html>

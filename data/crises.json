@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Asian Financial Crisis",
+    "start": 1997,
+    "end": 1998,
+    "description": "Azijska financijska kriza počela je 1997. nakon pritiska na valute i financijske sustave u jugoistočnoj Aziji. Kriza je dovela do snažnih devalvacija, pada investicija i recesijskih pritisaka u pogođenim državama, dok je globalni učinak bio slabiji nego 2008. ili 2020."
+  },
+  {
+    "name": "Dot-com Crisis",
+    "start": 2000,
+    "end": 2002,
+    "description": "Dot-com kriza nastala je nakon pucanja tehnološkog balona početkom 2000-ih. Najviše je pogodila razvijena tržišta, posebno SAD, kroz pad vrijednosti tehnoloških kompanija, slabije investicije i usporavanje gospodarskog rasta."
+  },
+  {
+    "name": "Global Financial Crisis",
+    "start": 2008,
+    "end": 2009,
+    "description": "Globalna financijska kriza povezana je s problemima na tržištu nekretnina, kreditnim rizikom i šokom u bankarskom sustavu. U mnogim državama vidi se snažan pad rasta BDP-a, rast nezaposlenosti i sporiji oporavak nakon 2009. godine."
+  },
+  {
+    "name": "Eurozone Debt Crisis",
+    "start": 2010,
+    "end": 2012,
+    "description": "Kriza javnog duga u eurozoni nastala je nakon 2008./2009., kada su se problemi državnog duga i fiskalne održivosti posebno istaknuli u dijelu europskih zemalja. Najvidljivija je u slabijem rastu, mjerama štednje i duljem oporavku u južnoj Europi."
+  },
+  {
+    "name": "COVID Recession",
+    "start": 2020,
+    "end": 2021,
+    "description": "COVID recesija bila je nagli ekonomski šok uzrokovan pandemijom, lockdownima i prekidima u globalnoj aktivnosti. Na podacima se često vidi oštar pad BDP-a u 2020. i zatim snažan oporavak u 2021., ali intenzitet pada i oporavka razlikuje se po državama."
+  },
+  {
+    "name": "Inflation / Energy Shock",
+    "start": 2022,
+    "end": 2023,
+    "description": "Inflacijski i energetski šok obilježen je rastom cijena energenata, hrane i općih potrošačkih cijena. U ovoj fazi korisno je usporediti inflaciju s rastom BDP-a i nezaposlenošću jer problem nije bio samo pad aktivnosti, nego i pritisak cijena."
+  }
+]
