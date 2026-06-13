@@ -1,20 +1,3 @@
-"""
-Optional helper script.
-
-Use it only if you download separate World Bank CSV files and want to merge them into the
-format expected by the D3 project.
-
-Expected input files in this folder or project root:
-- gdp_growth.csv       World Bank indicator NY.GDP.MKTP.KD.ZG
-- inflation.csv        World Bank indicator FP.CPI.TOTL.ZG
-- unemployment.csv     World Bank unemployment indicator
-
-Run:
-python scripts/normalize_worldbank_csv.py
-
-Output:
-data/economic_data.csv
-"""
 from pathlib import Path
 import pandas as pd
 
@@ -22,16 +5,15 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
 
 FILES = {
-    "gdp_growth": ROOT / "gdp_growth.csv",
-    "inflation": ROOT / "inflation.csv",
-    "unemployment": ROOT / "unemployment.csv",
+    "gdp_growth": ROOT / "data/gdp_growth.csv",
+    "inflation": ROOT / "data/inflation.csv",
+    "unemployment": ROOT / "data/unemployment.csv",
 }
 
 YEARS = [str(y) for y in range(1990, 2025)]
 
 
 def read_worldbank_wide(path: Path, value_name: str) -> pd.DataFrame:
-    # World Bank CSV exports often have metadata rows before the real header.
     raw = pd.read_csv(path, skiprows=4)
     raw = raw.rename(columns={
         "Country Name": "country_name",
@@ -59,7 +41,6 @@ def main() -> None:
         df = read_worldbank_wide(path, col)
         merged = df if merged is None else merged.merge(df, on=["country_name", "country_code", "year"], how="outer")
 
-    # Optional simple region placeholder. You can replace this with World Bank metadata later.
     merged["region"] = "Unknown"
     merged = merged[["country_code", "country_name", "region", "year", "gdp_growth", "inflation", "unemployment"]]
     merged = merged.sort_values(["country_name", "year"])

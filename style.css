@@ -163,7 +163,6 @@ code { color: #bae6fd; }
   .buttons { flex-direction: column; }
 }
 
-/* Updated project layout */
 .grid-one {
   display: grid;
   grid-template-columns: 1fr;
@@ -192,7 +191,6 @@ code { color: #bae6fd; }
   color: #111827;
 }
 
-/* Make slider track full width without the browser blue fill at the start */
 input[type="range"] {
   appearance: none;
   -webkit-appearance: none;

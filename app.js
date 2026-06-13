@@ -509,14 +509,15 @@ function showTooltip(event, d) {
 }
 
 function showTextTooltip(event, html) {
-  els.tooltip.hidden = false;
-  els.tooltip.html(html)
+  els.tooltip
+    .property("hidden", false)
+    .html(html)
     .style("left", `${event.clientX + 14}px`)
     .style("top", `${event.clientY + 14}px`);
 }
 
 function hideTooltip() {
-  els.tooltip.hidden = true;
+  els.tooltip.property("hidden", true);
 }
 
 function formatValue(v) {
